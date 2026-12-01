@@ -148,6 +148,8 @@ Settings are saved automatically in the project directory:
 
 MIT License - see LICENSE file.
 
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
+
 **Third-Party:** OpenAI Whisper (MIT), whisper.cpp (MIT), pywhispercpp (MIT), NVIDIA CUDA, AMD ROCm
 
 ## Author
